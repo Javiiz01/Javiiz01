@@ -25,7 +25,7 @@
 
 <br>
 
-## Connect with me ☕ :
+## Check Out My Social Media :
 
 <br>
 
