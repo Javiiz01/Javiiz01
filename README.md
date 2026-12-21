@@ -4,7 +4,7 @@
 
 asd
 
-- <img src="https://img.icons8.com/color/10/000000/gmail--v1.png"/>Reach out to me at: javiersaavedraa01@gmail.com
+- <img src="https://img.icons8.com/color/15/000000/gmail--v1.png"/> Reach out to me at: javiersaavedraa01@gmail.com
 <br>
 
 ## My Skills :
