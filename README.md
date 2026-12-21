@@ -10,7 +10,7 @@ asd
 
 <br>
 
-- ### Languages 💻
+- #### Languages 💻
 
 <br>
 
@@ -18,7 +18,7 @@ asd
 
 <br>
 
-- ### Learning 📚
+- #### Learning 📚
 
 <br>
 
