@@ -25,5 +25,5 @@ asd
 
 <br>
 
-[![@yopoh.0](https://img.icons8.com/fluency/35/000000/instagram-new.png "@yopoh.0")](https://www.instagram.com/yopoh.0/)
-[![@yopoh.0](https://img.icons8.com/fluency/35/000000/discord.png "yopoh")](https://discord.com/users/1396590204277624892)
+[![@yopoh.0](https://img.icons8.com/fluency/38/000000/instagram-new.png "@yopoh.0")](https://www.instagram.com/yopoh.0/)
+[![@yopoh.0](https://img.icons8.com/fluency/38/000000/discord.png "yopoh")](https://discord.com/users/1396590204277624892)
