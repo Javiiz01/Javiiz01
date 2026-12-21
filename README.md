@@ -12,7 +12,7 @@ asd
 
 - ***Languages*** 💻
 
-[![My Skills](https://skillicons.dev/icons?i=js,html)](https://skillicons.dev)
+[![Javiiz01](https://skillicons.dev/icons?i=js,html)](https://skillicons.dev)
 <br>
 
 - ***Learning*** 📚
