@@ -2,9 +2,7 @@
 
 ***About me***
 
-asd
-
-- <img src="https://img.icons8.com/color/20/000000/gmail--v1.png"/> Reach out to me at: javiersaavedraa01@gmail.com
+Soy Desarrollador Full Stack, apasionado por crear experiencias digitales fluidas y significativas. Mi objetivo es convertir ideas en productos reales y funcionales que se vean bien y funcionen aún mejor. Siempre estoy aprendiendo algo nuevo, ya sea un concepto de programación, una técnica de diseño o una mejor forma de estructurar el código.
 <br>
 
 ## My Skills :
