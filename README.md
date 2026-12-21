@@ -25,4 +25,4 @@ asd
 <br>
 
 [![@yopoh.0](https://img.icons8.com/fluency/48/000000/instagram-new.png "@yopoh.0")](https://www.instagram.com/yopoh.0/)
-[![@yopoh.0]([icons/DiscordBots.svg](https://github.com/tandpfun/skill-icons/blob/main/icons/Discord.svg) "yopoh")](https://discord.com/users/1396590204277624892)
+[![@yopoh.0](https://img.icons8.com/fluency/48/000000/icons/Discord.svg "yopoh")](https://discord.com/users/1396590204277624892)
