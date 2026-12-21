@@ -2,7 +2,7 @@
 
 ***About me***
 
-Soy Desarrollador Full Stack, apasionado por crear experiencias digitales fluidas y significativas. Mi objetivo es convertir ideas en productos reales y funcionales que se vean bien y funcionen aún mejor. Siempre estoy aprendiendo algo nuevo, ya sea un concepto de programación, una técnica de diseño o una mejor forma de estructurar el código.
+Soy Desarrollador, apasionado por crear experiencias digitales fluidas y significativas. Mi objetivo es convertir ideas en productos reales y funcionales que se vean bien y funcionen aún mejor. Siempre estoy aprendiendo algo nuevo, ya sea un concepto de programación, una técnica de diseño o una mejor forma de estructurar el código.
 <br>
 
 ## My Skills :
