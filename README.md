@@ -30,4 +30,4 @@
 <br>
 
 [![@yopoh.0](https://img.icons8.com/fluency/48/000000/instagram-new.png "@yopoh.0")](https://www.instagram.com/yopoh.0/)
-[![@yopoh.0]([https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white](https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Discord.svg) "yopoh")](https://discord.com/users/1396590204277624892)
+[![@yopoh.0](icons/DiscordBots.svg "yopoh")](https://discord.com/users/1396590204277624892)
