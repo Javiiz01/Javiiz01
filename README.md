@@ -29,4 +29,5 @@
 
 <br>
 
-[![@anushkawijegoonawardana97](https://img.icons8.com/fluency/48/000000/instagram-new.png "@yopoh.0")](https://www.instagram.com/yopoh.0/)
+[![@yopoh.0](https://img.icons8.com/fluency/48/000000/instagram-new.png "@yopoh.0")](https://www.instagram.com/yopoh.0/)
+[![@yopoh.0](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white "yopoh")](https://discord.com/users/1396590204277624892)
