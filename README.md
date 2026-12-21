@@ -12,7 +12,7 @@ asd
 
 - ***Languages*** 💻
 
-<img src="https://img.icons8.com/color/48/000000/html-5--v1.png"/> <img src="https://img.icons8.com/color/48/000000/javascript--v1.png"/>
+[![My Skills](https://skillicons.dev/icons?i=js,html)](https://skillicons.dev)
 <br>
 
 - ***Learning*** 📚
@@ -25,4 +25,4 @@ asd
 <br>
 
 [![@yopoh.0](https://img.icons8.com/fluency/48/000000/instagram-new.png "@yopoh.0")](https://www.instagram.com/yopoh.0/)
-[![@yopoh.0](https://skillicons.dev/icons?i=js,html,css,wasm "yopoh")](https://discord.com/users/1396590204277624892)
+[![@yopoh.0](asd "yopoh")](https://discord.com/users/1396590204277624892)
