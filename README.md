@@ -5,16 +5,13 @@
 Soy Programador Full Stack, apasionado por crear experiencias digitales fluidas y significativas. Mi objetivo es convertir ideas en productos reales y funcionales que se vean bien y funcionen aún mejor. Siempre estoy aprendiendo algo nuevo, ya sea un concepto de programación, una técnica de diseño o una mejor forma de estructurar el código.
 <br>
 
-## My Skills :
+## Languages & Tools :
 
 <br>
-
-- ***Languages*** 💻
-
 <img src="https://img.icons8.com/color/60/000000/html-5--v1.png"/> <img src="https://img.icons8.com/color/60/000000/javascript--v1.png"/> <img src="https://img.icons8.com/color/60/000000/python--v1.png"/> <img src="https://img.icons8.com/color/60/000000/visual-studio-code-2019--v1.png"/> <img src="https://img.icons8.com/color/60/000000/java-coffee-cup-logo--v1.png"/> <img src="https://img.icons8.com/color/60/000000/mysql-logo.png"/>
 <br>
 
-## Check Out My Social :
+## My Social Media :
 
 <br>
 
