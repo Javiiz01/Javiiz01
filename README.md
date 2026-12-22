@@ -21,4 +21,4 @@ I’m a Full Stack Developer who enjoys turning ideas into digital products that
 [![@yopoh.0](https://img.icons8.com/fluency/38/000000/instagram-new.png "@yopoh.0")](https://www.instagram.com/yopoh.0/)
 [![@yopoh.0](https://img.icons8.com/fluency/38/000000/discord.png "yopoh")](https://discord.com/users/1396590204277624892)
 
-<img width="1440" height="600" alt="footer" src="https://github.com/user-attachments/assets/bf6af6d5-e588-4335-a848-480725725d0d" />
+<img width="1440" height="600" alt="footer" src="https://github.com/Javiiz01/Javiiz01/blob/f7fb4460b354efb4be43c52c559e02d0cf937e88/footer.png" />
