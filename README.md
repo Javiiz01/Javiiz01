@@ -1,3 +1,5 @@
+<img width="1440" height="600" alt="header" src="https://github.com/user-attachments/assets/63656c83-6fb9-45bd-a81d-8519d584be6f" />
+
 <h1 align="center">Hi, I'm Javier <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 
 ***About me***
@@ -18,3 +20,5 @@ I’m a Full Stack Developer who enjoys turning ideas into digital products that
 
 [![@yopoh.0](https://img.icons8.com/fluency/38/000000/instagram-new.png "@yopoh.0")](https://www.instagram.com/yopoh.0/)
 [![@yopoh.0](https://img.icons8.com/fluency/38/000000/discord.png "yopoh")](https://discord.com/users/1396590204277624892)
+
+<img width="1440" height="600" alt="footer" src="https://github.com/user-attachments/assets/bf6af6d5-e588-4335-a848-480725725d0d" />
