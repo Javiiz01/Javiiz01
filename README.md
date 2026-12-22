@@ -2,7 +2,7 @@
 
 ***About me***
 
-Soy Programador Full Stack, apasionado por crear experiencias digitales fluidas y significativas. Mi objetivo es convertir ideas en productos reales y funcionales que se vean bien y funcionen aún mejor. Siempre estoy aprendiendo algo nuevo, ya sea un concepto de programación, una técnica de diseño o una mejor forma de estructurar el código.
+I’m a Full Stack Developer who enjoys turning ideas into digital products that look great and perform even better. I focus on building intuitive, fast, and well-crafted experiences from start to finish. I’m always learning—from new programming concepts and design trends to cleaner ways of structuring code.
 <br>
 
 ## Languages & Tools :
