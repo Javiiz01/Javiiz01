@@ -1,5 +1,7 @@
 <img width="1440" height="600" alt="header" src="https://github.com/Javiiz01/Javiiz01/blob/a9a427fbf7de7ee4353182bd2fe7dddecd553a97/header.png" />
 
+  <img src="https://komarev.com/ghpvc/?username=Javiiz01&label=Profile+Views&color=6a0dad&style=flat" alt="Profile Views"> 
+
 <h1 align="center">Hey, I'm Javier <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 
 ***About me***
