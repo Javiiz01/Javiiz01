@@ -2,6 +2,8 @@
 
 <h1 align="center">Hey, I'm Javier <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 
+<br>
+
   <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Javiiz01&label=Profile+Views&color=6a0dad&style=flat" alt="Profile Views"> 
 
