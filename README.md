@@ -11,7 +11,7 @@
 
 ***About me***
 
-I’m a Full Stack Developer who enjoys turning ideas into digital products that look great and perform even better. I focus on building intuitive, fast, and well-crafted experiences from start to finish. I’m always learning—from new programming concepts and design trends to cleaner ways of structuring code.
+I am a Full Stack Developer dedicated to transforming ideas into digital products that combine refined visual design with high performance. My focus is on engineering intuitive, fast, and well-architected experiences from conception to deployment. I am committed to continuous learning, regularly exploring emerging programming concepts, design standards, and cleaner approaches to structuring code.
 <br>
 
 ## Languages & Tools :
